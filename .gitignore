@@ -1,0 +1,32 @@
+# C++ / JUCE
+audio-engine/Builds/
+audio-engine/JuceLibraryCode/
+*.o
+*.obj
+*.exe
+*.app
+*.xcodeproj
+*.sln
+*.vcxproj
+
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Arduino
+arduino/*/build/
+*.hex
+
+# JUCE Installation (don't commit this)
+JUCE/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
